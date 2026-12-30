@@ -72,8 +72,7 @@ export interface ScoredCandidate {
 
 /** A source of candidate documents. Built-in `dir`, or a user `command`. */
 export type SourceConfig =
-	| { type: "dir"; path: string; recursive?: boolean }
-	| { type: "command"; command: string; label?: string };
+	{ type: "dir"; path: string; recursive?: boolean } | { type: "command"; command: string; label?: string };
 
 /** docsync config file shape (see config.ts). All fields optional with defaults. */
 export interface DocsyncConfig {
